@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="High Roofing Leads provides outsourced cold-calling and pre-qualified roofing appointments with exclusive ZIP code protection. English and Spanish callers, call recordings, 48-hour launch.">
+  <meta name="theme-color" content="#0B1528">
+  <link rel="icon" type="image/png" href="assets/img/HRL_logo.png">
+  <meta property="og:title" content="High Roofing Leads | Outsourced Cold-Calling & Roofing Appointments">
+  <meta property="og:description" content="Exclusive, pre-qualified roofing inspections booked straight onto your calendar.">
+  <meta property="og:image" content="assets/img/HRL_google_form_header.png">
+  <meta property="og:type" content="website">
+  <title>High Roofing Leads | Exclusive Outsourced Cold-Calling & Appointments</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <img src="assets/img/HRL_logo.png" alt="High Roofing Leads Logo">
+        <div>
+          <span class="brand-title">High Roofing Leads</span>
+          <span class="brand-sub">Outsourced Cold-Calling Services</span>
+        </div>
+      </a>
+      <nav class="nav-links">
+        <a href="#calls">Real Calls</a>
+        <a href="#compare">Why HRL</a>
+        <a href="#calculator">ROI Calculator</a>
+        <a href="#packages">Packages</a>
+      </nav>
+      <div class="nav-right">
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle Light or Dark Mode">
+          <span id="themeIcon">🌙</span>
+          <span id="themeText">Dark</span>
+        </button>
+        <a href="#book" class="btn btn-gold" style="padding: 10px 18px; font-size: 0.86rem;">Lock ZIP Codes</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-video" aria-hidden="true">
+      <video class="vid vid-light" id="vidLight" autoplay muted loop playsinline preload="auto" poster="assets/video/hero-poster-light.jpg">
+        <source src="assets/video/hero-light.mp4" type="video/mp4">
+      </video>
+      <video class="vid vid-dark" id="vidDark" muted loop playsinline preload="metadata" poster="assets/video/hero-poster-dark.jpg">
+        <source src="assets/video/hero-dark.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="hero-shadow"></div>
+    </div>
+    <div class="container hero-grid">
+      <div class="reveal">
+        <div class="badge"><span class="dot"></span> Exclusive Territory Lock • 48-Hr Launch</div>
+        <h1>Fill Your Calendar With <span>Pre-Qualified Roofing</span> Inspections.</h1>
+        <p>Stop paying for shared leads. Our callers dial homeowners under <strong>your company name</strong>, verify roof age, home insurance, and decision-maker presence, and book directly onto your calendar.</p>
+        <div class="hero-actions">
+          <a href="#book" class="btn btn-gold">Check ZIP Code Availability →</a>
+          <a href="#calls" class="btn btn-outline">▶ Listen to Real Call Samples</a>
+        </div>
+        <div class="trust-row">
+          <span><b class="check">✓</b> 100% Exclusive Leads</span>
+          <span><b class="check">✓</b> Insurance & Age Verified</span>
+          <span><b class="check">✓</b> English & Spanish</span>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <img src="assets/img/HRL_google_form_header.png" alt="High Roofing Leads Header" class="hero-banner">
+        <img
+          src="https://images.unsplash.com/photo-1632759145351-1d592919f522?auto=format&fit=crop&w=900&q=80"
+          alt="Residential house roof inspection"
+          class="hero-photo"
+          onerror="this.style.display='none'"
+        >
+        <div class="ticket">
+          <div class="ticket-head">
+            <strong>📅 CONFIRMED INSPECTION</strong>
+            <span class="pill-ok">VERIFIED</span>
+          </div>
+          <div class="ticket-grid">
+            <div>Owner Status: <strong>Verified Homeowner</strong></div>
+            <div>Roof Age: <strong>10+ Years</strong></div>
+            <div>Insurance: <strong>Active Policy</strong></div>
+            <div>Contract Status: <strong>No Active Roofer</strong></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="container stats-grid">
+      <div class="reveal">
+        <div class="stat-num" data-target="14200">0</div>
+        <div class="stat-label">Inspections Booked</div>
+      </div>
+      <div class="reveal">
+        <div class="stat-num" data-target="91">0</div>
+        <div class="stat-label">Show-Up Rate (%)</div>
+      </div>
+      <div class="reveal">
+        <div class="stat-num" data-target="48">0</div>
+        <div class="stat-label">Hours to Launch</div>
+      </div>
+      <div class="reveal">
+        <div class="stat-num" data-target="100">0</div>
+        <div class="stat-label">Exclusive ZIP Lock (%)</div>
+      </div>
+    </div>
+  </div>
+
+  <section id="calls">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Live Proof</span>
+        <h2>Listen to Real Qualified Calls</h2>
+        <p>Hear how our callers handle objections, check roof age and insurance, and lock confirmed inspection slots.</p>
+      </div>
+
+      <div class="calls-grid">
+        <div class="call-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1556745757-8d76bdb6984b?auto=format&fit=crop&w=800&q=80"
+            alt="Outbound sales call booking appointment"
+            class="call-thumb"
+            onerror="this.style.display='none'"
+          >
+          <div class="call-body">
+            <div>
+              <div class="call-top">
+                <span class="call-tag">CALL #01</span>
+                <span style="font-size: 0.8rem; color: var(--success); font-weight: 700;">✓ Sat 8:00 AM</span>
+              </div>
+              <h3>Confirmed Saturday Inspection</h3>
+              <p>Caller confirms schedule before a weekend trip, verifies property ownership, and sets a clear 8:00 AM arrival window.</p>
+              <div class="tags">
+                <span>✓ Owner Confirmed</span>
+                <span>✓ Exact Time Set</span>
+              </div>
+            </div>
+            <div class="player">
+              <button class="play-btn" data-audio="a1">▶</button>
+              <div class="prog-wrap">
+                <div class="prog-bar" data-for="a1"><div class="prog-fill" id="f-a1"></div></div>
+                <div class="time-txt"><span id="c-a1">0:00</span><span id="d-a1">1:34</span></div>
+              </div>
+              <audio id="a1" src="assets/audio/HRL_1_final.mp3" preload="metadata"></audio>
+            </div>
+          </div>
+        </div>
+
+        <div class="call-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80"
+            alt="Home inspection and roof check"
+            class="call-thumb"
+            onerror="this.style.display='none'"
+          >
+          <div class="call-body">
+            <div>
+              <div class="call-top">
+                <span class="call-tag">CALL #02</span>
+                <span style="font-size: 0.8rem; color: var(--success); font-weight: 700;">✓ Full Qualification</span>
+              </div>
+              <h3>10+ Year Roof & Insurance Check</h3>
+              <p>Homeowner works weekdays; caller pivots to weekend availability, confirms roof is over 10 years old, insured, and contract-free.</p>
+              <div class="tags">
+                <span>✓ Roof > 10 Yrs</span>
+                <span>✓ Insured</span>
+                <span>✓ No Contract</span>
+              </div>
+            </div>
+            <div class="player">
+              <button class="play-btn" data-audio="a2">▶</button>
+              <div class="prog-wrap">
+                <div class="prog-bar" data-for="a2"><div class="prog-fill" id="f-a2"></div></div>
+                <div class="time-txt"><span id="c-a2">0:00</span><span id="d-a2">3:34</span></div>
+              </div>
+              <audio id="a2" src="assets/audio/HRL_2_final.mp3" preload="metadata"></audio>
+            </div>
+          </div>
+        </div>
+
+        <div class="call-card reveal">
+          <img
+            src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=800&q=80"
+            alt="Homeowner property consultation"
+            class="call-thumb"
+            onerror="this.style.display='none'"
+          >
+          <div class="call-body">
+            <div>
+              <div class="call-top">
+                <span class="call-tag">CALL #03</span>
+                <span style="font-size: 0.8rem; color: var(--success); font-weight: 700;">✓ Next-Day Slot</span>
+              </div>
+              <h3>Homeowner Ready for Estimate</h3>
+              <p>Homeowner wants a free roof estimate; caller verifies insurance and no prior contractor, then books 9:00 AM the next morning.</p>
+              <div class="tags">
+                <span>✓ Estimate Ready</span>
+                <span>✓ Insured</span>
+                <span>✓ 9:00 AM Booked</span>
+              </div>
+            </div>
+            <div class="player">
+              <button class="play-btn" data-audio="a3">▶</button>
+              <div class="prog-wrap">
+                <div class="prog-bar" data-for="a3"><div class="prog-fill" id="f-a3"></div></div>
+                <div class="time-txt"><span id="c-a3">0:00</span><span id="d-a3">1:43</span></div>
+              </div>
+              <audio id="a3" src="assets/audio/HRL_3_final.mp3" preload="metadata"></audio>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" class="alt-bg">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Comparison</span>
+        <h2>Shared Lead Portals vs. High Roofing Leads</h2>
+        <p>See why roofing contractors prefer pre-qualified, exclusive appointments.</p>
+      </div>
+
+      <div class="table-wrap reveal">
+        <table>
+          <thead>
+            <tr>
+              <th>Criteria</th>
+              <th>Shared Lead Portals</th>
+              <th class="hrl-col">High Roofing Leads</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Exclusivity</td>
+              <td>Sent to multiple competitors</td>
+              <td class="hrl-col">✓ 100% Exclusive to You</td>
+            </tr>
+            <tr>
+              <td>Qualification</td>
+              <td>Basic form submission</td>
+              <td class="hrl-col">✓ Live phone screening + recording</td>
+            </tr>
+            <tr>
+              <td>Brand Pitch</td>
+              <td>Generic marketplace</td>
+              <td class="hrl-col">✓ Under Your Company Name</td>
+            </tr>
+            <tr>
+              <td>Pre-Visit Confirmation</td>
+              <td>None</td>
+              <td class="hrl-col">✓ Confirmed before rep dispatches</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="calculator">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">ROI Estimator</span>
+        <h2>Estimate Your Monthly Pipeline</h2>
+        <p>Move the sliders to preview potential revenue from qualified inspections.</p>
+      </div>
+
+      <div class="calc-card reveal">
+        <div>
+          <div class="slider-item">
+            <div class="slider-top"><label>Monthly Appointments</label><span id="l-appts">25</span></div>
+            <input type="range" id="r-appts" min="10" max="100" step="5" value="25">
+          </div>
+          <div class="slider-item">
+            <div class="slider-top"><label>Close Rate (%)</label><span id="l-close">30%</span></div>
+            <input type="range" id="r-close" min="15" max="60" step="5" value="30">
+          </div>
+          <div class="slider-item">
+            <div class="slider-top"><label>Average Job Value ($)</label><span id="l-job">$14,000</span></div>
+            <input type="range" id="r-job" min="8000" max="30000" step="1000" value="14000">
+          </div>
+        </div>
+        <div class="calc-out">
+          <div style="font-size: 0.82rem; letter-spacing: 1.5px; text-transform: uppercase; color: #CBD5E1;">Projected Monthly Revenue</div>
+          <div class="calc-num" id="out-rev">$105,000</div>
+          <p style="font-size: 0.92rem; color: #E2E8F0; margin-bottom: 18px;">Approx. <strong id="out-deals" style="color: var(--gold-bright);">7.5 jobs</strong> closed per month</p>
+          <a href="#book" class="btn btn-gold" style="width: 100%;">Claim Your ZIP Codes</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="packages" class="alt-bg">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Packages</span>
+        <h2>Select Your Appointment Batch</h2>
+        <p>All plans include exclusive territory locking, custom filters, recordings, and 48-hour launch.</p>
+      </div>
+
+      <div class="plans-grid">
+        <div class="plan reveal">
+          <div>
+            <h3>Pilot</h3>
+            <p style="color: var(--muted); font-size: 0.9rem;">Test quality and show-up rates in your area.</p>
+            <div class="plan-appts">10 Appointments</div>
+            <ul>
+              <li><b class="check">✓</b> Exclusive ZIP Code Lock</li>
+              <li><b class="check">✓</b> Custom Qualification Rules</li>
+              <li><b class="check">✓</b> Call Recordings & Notes</li>
+            </ul>
+          </div>
+          <a href="#book" class="btn btn-outline" style="width: 100%;">Select Pilot</a>
+        </div>
+
+        <div class="plan featured reveal">
+          <div class="pop-badge">Most Popular</div>
+          <div>
+            <h3>Growth</h3>
+            <p style="color: var(--muted); font-size: 0.9rem;">Consistent weekly inspection flow for active reps.</p>
+            <div class="plan-appts">25 Appointments</div>
+            <ul>
+              <li><b class="check">✓</b> Multi-ZIP Territory Protection</li>
+              <li><b class="check">✓</b> Branded Outbound Callers</li>
+              <li><b class="check">✓</b> English & Spanish Calling</li>
+              <li><b class="check">✓</b> Pre-Visit Confirmation</li>
+            </ul>
+          </div>
+          <a href="#book" class="btn btn-gold" style="width: 100%;">Select Growth</a>
+        </div>
+
+        <div class="plan reveal">
+          <div>
+            <h3>Scale</h3>
+            <p style="color: var(--muted); font-size: 0.9rem;">High-volume pipeline for multi-rep teams.</p>
+            <div class="plan-appts">50 Appointments</div>
+            <ul>
+              <li><b class="check">✓</b> Expanded Territory Lock</li>
+              <li><b class="check">✓</b> Dedicated Calling Team</li>
+              <li><b class="check">✓</b> Priority Scheduling Support</li>
+            </ul>
+          </div>
+          <a href="#book" class="btn btn-outline" style="width: 100%;">Select Scale</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="book">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Territory Check</span>
+        <h2>Lock Your Target ZIP Codes</h2>
+        <p>Submit your details to check availability in your service area.</p>
+      </div>
+
+      <div class="form-card reveal">
+        <form id="bookForm">
+          <div class="f-grid">
+            <div class="f-group">
+              <label>Full Name *</label>
+              <input type="text" required placeholder="John Smith">
+            </div>
+            <div class="f-group">
+              <label>Company Name *</label>
+              <input type="text" required placeholder="Top Cover Roofing">
+            </div>
+            <div class="f-group">
+              <label>Phone Number *</label>
+              <input type="tel" required placeholder="(555) 123-4567">
+            </div>
+            <div class="f-group">
+              <label>Email *</label>
+              <input type="email" required placeholder="john@company.com">
+            </div>
+            <div class="f-group">
+              <label>Target ZIP Codes / City *</label>
+              <input type="text" required placeholder="e.g. 30301, 30303 (Atlanta)">
+            </div>
+            <div class="f-group">
+              <label>Package</label>
+              <select>
+                <option>Pilot (10 Appointments)</option>
+                <option selected>Growth (25 Appointments)</option>
+                <option>Scale (50 Appointments)</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-gold" style="width: 100%; padding: 15px;">Check Territory Availability →</button>
+          <div class="done-box" id="doneBox">✓ Request received. We will review your ZIP codes and follow up shortly.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-col">
+          <a href="#" class="footer-brand">
+            <img src="assets/img/HRL_logo.png" alt="High Roofing Leads logo">
+            <strong>High Roofing Leads</strong>
+          </a>
+          <p class="footer-about">Outsourced cold-calling and appointment setting for roofing contractors. Exclusive territories, verified homeowners, and confirmed inspections on your calendar.</p>
+          <div class="socials">
+            <!-- TODO: replace # with your real social links -->
+            <a href="#" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12z"/></svg></a>
+            <a href="#" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zm5.25-3.25a1.05 1.05 0 1 1 0 2.1 1.05 1.05 0 0 1 0-2.1z"/></svg></a>
+            <a href="#" target="_blank" rel="noopener" aria-label="Slack"><svg viewBox="0 0 24 24"><path d="M5.04 15.16a2.52 2.52 0 1 1-2.52-2.52h2.52v2.52zm1.27 0a2.52 2.52 0 0 1 5.04 0v6.32a2.52 2.52 0 0 1-5.04 0v-6.32zM8.83 5.04a2.52 2.52 0 1 1 2.52-2.52v2.52H8.83zm0 1.28a2.52 2.52 0 0 1 0 5.04H2.52a2.52 2.52 0 0 1 0-5.04h6.31zM18.96 8.84a2.52 2.52 0 1 1 2.52 2.52h-2.52V8.84zm-1.27 0a2.52 2.52 0 0 1-5.04 0V2.52a2.52 2.52 0 0 1 5.04 0v6.32zM15.17 18.96a2.52 2.52 0 1 1-2.52 2.52v-2.52h2.52zm0-1.27a2.52 2.52 0 0 1 0-5.04h6.31a2.52 2.52 0 0 1 0 5.04h-6.31z"/></svg></a>
+            <a href="https://wa.me/YOUR_NUMBER" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12.04 2a9.93 9.93 0 0 0-8.5 15.07L2 22l5.07-1.5A9.94 9.94 0 1 0 12.04 2zm0 1.8a8.13 8.13 0 1 1-4.2 15.1l-.3-.18-3 .88.9-2.92-.2-.31A8.13 8.13 0 0 1 12.04 3.8zm-3.2 4.1c-.17 0-.45.06-.69.32-.24.26-.9.88-.9 2.15 0 1.26.92 2.48 1.05 2.65.13.17 1.8 2.88 4.44 3.92 2.2.87 2.64.7 3.12.66.48-.04 1.53-.63 1.75-1.23.21-.6.21-1.12.15-1.23-.07-.1-.24-.17-.5-.3-.26-.13-1.53-.76-1.77-.84-.24-.09-.4-.13-.58.13-.17.26-.67.84-.82 1.01-.15.17-.3.2-.56.07-.26-.13-1.1-.4-2.1-1.29-.77-.69-1.3-1.54-1.45-1.8-.15-.26-.02-.4.11-.53.12-.12.26-.3.4-.46.13-.15.17-.26.26-.43.09-.17.04-.33-.02-.46-.07-.13-.58-1.4-.8-1.92-.2-.5-.42-.43-.58-.44h-.5z"/></svg></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#calls">Real Call Samples</a></li>
+            <li><a href="#compare">Why HRL</a></li>
+            <li><a href="#calculator">ROI Calculator</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#book">Check Availability</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Packages</h4>
+          <ul>
+            <li><a href="#packages">Pilot &middot; 10 Appointments</a></li>
+            <li><a href="#packages">Growth &middot; 25 Appointments</a></li>
+            <li><a href="#packages">Scale &middot; 50 Appointments</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="contact-list">
+            <!-- TODO: replace with your real WhatsApp number and email -->
+            <li>
+              <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+              <a href="https://wa.me/YOUR_NUMBER" target="_blank" rel="noopener">WhatsApp: +1 (000) 000-0000</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24"><path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm0 2v.5l8 5 8-5V6H4zm16 12V9l-8 5-8-5v9h16z"/></svg>
+              <a href="mailto:info@yourdomain.com">info@yourdomain.com</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 2a8 8 0 1 1 0 16 8 8 0 0 1 0-16zm-1 3v5.4l4.3 2.5 1-1.7-3.3-1.9V7h-2z"/></svg>
+              <span>Mon &ndash; Sat &middot; 9:00 AM &ndash; 6:00 PM</span>
+            </li>
+          </ul>
+          <a href="#book" class="btn btn-gold footer-cta">Lock Your ZIP Codes</a>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; <span id="year">2026</span> High Roofing Leads. All rights reserved.</span>
+        <a href="#" class="to-top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/waves.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
